@@ -14,3 +14,8 @@ models/*.task
 # rahasia
 .env
 .env.*
+
+# keluaran notebook VLM (dibuat ulang saat dijalankan)
+grid_vlm/
+ckpt_vlm/
+hasil_vlm/adaptor_lora/

@@ -33,6 +33,8 @@ Kenapa "bermakna": satu gerakan bisa berarti lain tergantung konteks. Contoh dar
 | `buat_notebook.py` | sumber notebook (ubah di sini lalu `python buat_notebook.py`) |
 | `unggah_hf.py` | unggah dataset / model ke Hugging Face dari laptop |
 | `hasil_model/` | model hasil latih (ONNX + config + metrik + gambar evaluasi) |
+| `Latih_VLM_Qwen3.ipynb` | **notebook Colab VLM**: Qwen3-VL-4B zero-shot vs. fine-tuning QLoRA, dibandingkan dengan BiGRU |
+| `buat_notebook_vlm.py` | sumber notebook VLM (ubah di sini lalu `python buat_notebook_vlm.py`) |
 
 ## Langkah
 
@@ -80,6 +82,19 @@ python jalankan_notebook.py    # memakai data_hf/, hasil di hasil_model/ (+ note
   tanya disertai alis lebih terangkat (0,39 vs 0,26), bukan alis turun seperti yang semula diasumsikan.
 - Fitur wajah tidak menaikkan akurasi pengenalan kata tunggal (98,4% dengan wajah vs 99,1% tanpa wajah);
   perannya ada pada penentuan jenis kalimat di model makna.
+
+## Eksperimen VLM (Vision-Language Model)
+
+`Latih_VLM_Qwen3.ipynb` menguji VLM dari Hugging Face, yaitu **Qwen/Qwen3-VL-4B-Instruct**, untuk mengenali 40 isyarat kata:
+
+1. Tiap video diringkas jadi 1 gambar grid 8 frame. Bagian diam di awal dan akhir video dibuang.
+2. **Zero-shot**: VLM diberi grid + daftar 40 kata tanpa pelatihan.
+3. **Fine-tuning QLoRA**: model 4-bit, hanya adaptor LoRA di bagian bahasa yang dilatih (data train 1.400 video).
+4. Evaluasi top-1 / top-3 / F1 pada data uji yang sama (320 video), lalu dibandingkan dengan BiGRU.
+
+Cara menjalankan: buka https://colab.research.google.com → *Upload* `Latih_VLM_Qwen3.ipynb` → *Runtime → Change runtime
+type → T4 GPU* → *Run all*. Video diunduh otomatis dari Kaggle. Hasil (`metrik_vlm.json`, grafik, adaptor LoRA)
+terunduh sebagai `hasil_vlm.zip`. Pembanding: ganti `MODEL_ID` ke `Qwen/Qwen3-VL-8B-Instruct` (GPU L4/A100) atau `-2B-`.
 
 ## Catatan repo
 
