@@ -33,8 +33,11 @@ Kenapa "bermakna": satu gerakan bisa berarti lain tergantung konteks. Contoh dar
 | `buat_notebook.py` | sumber notebook (ubah di sini lalu `python buat_notebook.py`) |
 | `unggah_hf.py` | unggah dataset / model ke Hugging Face dari laptop |
 | `hasil_model/` | model hasil latih (ONNX + config + metrik + gambar evaluasi) |
-| `Latih_VLM_Qwen3.ipynb` | **notebook Colab VLM**: Qwen3-VL-4B zero-shot vs. fine-tuning QLoRA, dibandingkan dengan BiGRU |
-| `buat_notebook_vlm.py` | sumber notebook VLM (ubah di sini lalu `python buat_notebook_vlm.py`) |
+| `Latih_VLM_Qwen3.ipynb` | **notebook Colab VLM**: Qwen3-VL (2B/4B) zero-shot vs. fine-tuning QLoRA, dibandingkan dengan BiGRU |
+| `Uji_Pengguna_VLM.ipynb` | **notebook Colab uji pengguna**: muat adaptor hasil latih, tebak video rekaman sendiri |
+| `PANDUAN_REKAM_VIDEO.md` | cara merekam dan menamai video untuk uji pengguna |
+| `beri_nama_video.py` | ganti nama video HP (IMG_xxxx) jadi nama kata sesuai urutan rekaman |
+| `buat_notebook_vlm.py` | sumber kedua notebook VLM (ubah di sini lalu `python buat_notebook_vlm.py`) |
 
 ## Langkah
 
@@ -97,7 +100,15 @@ python jalankan_notebook.py    # memakai data_hf/, hasil di hasil_model/ (+ note
 Cara menjalankan: buka
 https://colab.research.google.com/github/rizkyandito/bisindo-isyarat-model/blob/main/Latih_VLM_Qwen3.ipynb →
 *Runtime → Change runtime type → T4 GPU* → *Run all*. Video diunduh otomatis dari Kaggle. Hasil terunduh sebagai
-`hasil_vlm_<model>.zip`. Jalankan sekali dengan `PILIH_MODEL = "2B"` (default, ringan) dan sekali dengan `"4B"`.
+`hasil_vlm_<model>.zip` dan disalin ke Google Drive `MyDrive/TA_VLM/`. Jalankan sekali dengan
+`PILIH_MODEL = "2B"` (default, ringan) dan sekali dengan `"4B"`.
+
+**Uji pengguna** (video rekaman sendiri, meniru video di kamus web; lihat `PANDUAN_REKAM_VIDEO.md`):
+taruh video di Google Drive `MyDrive/TA_VLM/video_uji_pengguna/`, lalu buka
+https://colab.research.google.com/github/rizkyandito/bisindo-isyarat-model/blob/main/Uji_Pengguna_VLM.ipynb →
+*T4 GPU* → *Run all*. Notebook memuat adaptor dari Drive (tanpa melatih ulang), lalu memberi tabel tebakan per video,
+akurasi top-1/top-3 dibanding data uji Kaggle, waktu respons, dan galeri grid (`uji_pengguna_<model>.zip`).
+Bila video sudah siap sebelum melatih, bagian 7 notebook latih langsung menjalankan uji yang sama.
 
 Model VLM tidak dijalankan di Vercel, karena Vercel tidak punya GPU dan memorinya terbatas. Bila dipasang di web,
 VLM ditaruh di server GPU terpisah (mis. Hugging Face Space), dan web hanya mengirim grid gambar.
