@@ -85,16 +85,22 @@ python jalankan_notebook.py    # memakai data_hf/, hasil di hasil_model/ (+ note
 
 ## Eksperimen VLM (Vision-Language Model)
 
-`Latih_VLM_Qwen3.ipynb` menguji VLM dari Hugging Face, yaitu **Qwen/Qwen3-VL-4B-Instruct**, untuk mengenali 40 isyarat kata:
+`Latih_VLM_Qwen3.ipynb` menguji VLM dari Hugging Face, yaitu keluarga **Qwen3-VL**, untuk mengenali 40 isyarat kata:
 
-1. Tiap video diringkas jadi 1 gambar grid 8 frame. Bagian diam di awal dan akhir video dibuang.
+1. Tiap video diringkas jadi 1 gambar grid 8 frame. Bagian diam di awal dan akhir video dibuang. Gambar dipotong di
+   area wajah dan tangan (MediaPipe Pose), sehingga detail isyarat lebih besar tanpa menambah ukuran gambar.
 2. **Zero-shot**: VLM diberi grid + daftar 40 kata tanpa pelatihan.
 3. **Fine-tuning QLoRA**: model 4-bit, hanya adaptor LoRA di bagian bahasa yang dilatih (data train 1.400 video).
-4. Evaluasi top-1 / top-3 / F1 pada data uji yang sama (320 video), lalu dibandingkan dengan BiGRU.
+4. Evaluasi top-1 / top-3 / F1 pada data uji yang sama (320 video), dibandingkan dengan BiGRU.
+5. **Berat model**: ukuran file, memori GPU puncak, token per gambar, detik per video, ukuran adaptor.
 
-Cara menjalankan: buka https://colab.research.google.com → *Upload* `Latih_VLM_Qwen3.ipynb` → *Runtime → Change runtime
-type → T4 GPU* → *Run all*. Video diunduh otomatis dari Kaggle. Hasil (`metrik_vlm.json`, grafik, adaptor LoRA)
-terunduh sebagai `hasil_vlm.zip`. Pembanding: ganti `MODEL_ID` ke `Qwen/Qwen3-VL-8B-Instruct` (GPU L4/A100) atau `-2B-`.
+Cara menjalankan: buka
+https://colab.research.google.com/github/rizkyandito/bisindo-isyarat-model/blob/main/Latih_VLM_Qwen3.ipynb →
+*Runtime → Change runtime type → T4 GPU* → *Run all*. Video diunduh otomatis dari Kaggle. Hasil terunduh sebagai
+`hasil_vlm_<model>.zip`. Jalankan sekali dengan `PILIH_MODEL = "2B"` (default, ringan) dan sekali dengan `"4B"`.
+
+Model VLM tidak dijalankan di Vercel, karena Vercel tidak punya GPU dan memorinya terbatas. Bila dipasang di web,
+VLM ditaruh di server GPU terpisah (mis. Hugging Face Space), dan web hanya mengirim grid gambar.
 
 ## Catatan repo
 
