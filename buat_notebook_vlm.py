@@ -459,7 +459,7 @@ FOLDER_DRIVE = Path("/content/drive/MyDrive/TA_VLM")
 if PAKAI_DRIVE:
     from google.colab import drive
     drive.mount("/content/drive")
-    FOLDER_DRIVE.mkdir(parents=True, exist_ok=True)
+    (FOLDER_DRIVE / "video_uji_pengguna").mkdir(parents=True, exist_ok=True)   # tempat video rekaman
 FOLDER_VIDEO_SAYA = Path(os.environ.get("VLM_VIDEO_SAYA")
                          or (FOLDER_DRIVE / "video_uji_pengguna" if PAKAI_DRIVE else "video_uji_pengguna"))
 
@@ -842,7 +842,7 @@ FOLDER_DRIVE = Path("/content/drive/MyDrive/TA_VLM")
 if PAKAI_DRIVE:
     from google.colab import drive
     drive.mount("/content/drive")
-    FOLDER_DRIVE.mkdir(parents=True, exist_ok=True)
+    (FOLDER_DRIVE / "video_uji_pengguna").mkdir(parents=True, exist_ok=True)   # tempat video rekaman
 SUMBER_HASIL = Path(os.environ.get("VLM_SUMBER_HASIL")
                     or FOLDER_DRIVE / f"hasil_vlm_Qwen3-VL-{PILIH_MODEL}-Instruct_potong.zip")
 FOLDER_VIDEO_SAYA = Path(os.environ.get("VLM_VIDEO_SAYA")
