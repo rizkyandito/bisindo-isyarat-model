@@ -1,0 +1,5988 @@
+{
+ "zero_shot": [
+  {
+   "kata": "Apa",
+   "nomor": 43,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 44,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 45,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 47,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 48,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 49,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 50,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 43,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 45,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 46,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 47,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 48,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 49,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan",
+    "Membaca"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 50,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 43,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 49,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 50,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 43,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 44,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 45,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 46,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 47,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 48,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 49,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 50,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 43,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 44,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 45,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 47,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 48,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 49,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 50,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 43,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 48,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 49,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 50,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 43,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 44,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Kami",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 47,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 49,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 50,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 43,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 47,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 49,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 50,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 43,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 44,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 45,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 47,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 48,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 49,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 50,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 43,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 44,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 45,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 47,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 48,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Halo",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 49,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 50,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 43,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 44,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 45,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 46,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 48,
+   "jawaban_mentah": "Kapan",
+   "kandidat": [
+    "Kapan",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 49,
+   "jawaban_mentah": "Kapan",
+   "kandidat": [
+    "Kapan",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 50,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 48,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Halo",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 49,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 50,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kapan",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 49,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 50,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 43,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 49,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 50,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 43,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 44,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 45,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 47,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 48,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 49,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 50,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 43,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kapan",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 44,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kapan",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 45,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 46,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 47,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 48,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kapan",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 49,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kapan",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 50,
+   "jawaban_mentah": "Kapan",
+   "kandidat": [
+    "Kapan",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 44,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 46,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 49,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 50,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 49,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 50,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 43,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Kapan",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 44,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 45,
+   "jawaban_mentah": "Makan",
+   "kandidat": [
+    "Makan",
+    "Kapan",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 46,
+   "jawaban_mentah": "Makan",
+   "kandidat": [
+    "Makan",
+    "Kapan",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 47,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 48,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kapan",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 49,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kapan",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 50,
+   "jawaban_mentah": "Membaca",
+   "kandidat": [
+    "Membaca",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 44,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 48,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 49,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 50,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami",
+    "Kamu"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 48,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 49,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 50,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 43,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Membaca",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 44,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 45,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 46,
+   "jawaban_mentah": "Membaca",
+   "kandidat": [
+    "Membaca",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 47,
+   "jawaban_mentah": "Membaca",
+   "kandidat": [
+    "Membaca",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 48,
+   "jawaban_mentah": "Membaca",
+   "kandidat": [
+    "Membaca",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 49,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 50,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 44,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 45,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 47,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 49,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 50,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 43,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 45,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 46,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 47,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 48,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 49,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 50,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 43,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 44,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Membaca",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 45,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 47,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 48,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 49,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 50,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kita",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 49,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 50,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 49,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 50,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 44,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 46,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami",
+    "Kamu"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 49,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami",
+    "Kamu"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 50,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 43,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Saya"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 44,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Saya"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 45,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 46,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 47,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 48,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 49,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 50,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 43,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 44,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 45,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 46,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 47,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 48,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 49,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 50,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 43,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 45,
+   "jawaban_mentah": "Kapan",
+   "kandidat": [
+    "Kapan",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 47,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 48,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 49,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 50,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 44,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 45,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 46,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kapan",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 47,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 49,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 50,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 43,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 44,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 45,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 48,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 49,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 50,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 43,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 44,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 45,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 47,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 48,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 49,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 50,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 45,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 49,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 50,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 44,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 47,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 48,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 49,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 50,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 43,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 44,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Membaca",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 45,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Membaca",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 47,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Membaca",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 48,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 49,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Membaca",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 50,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Membaca",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 43,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 44,
+   "jawaban_mentah": "Baik",
+   "kandidat": [
+    "Baik",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 45,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 46,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 47,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 48,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 49,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 50,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Kami",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 43,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 48,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 49,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 50,
+   "jawaban_mentah": "Apakah",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Bagaimana",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 48,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 49,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 50,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Halo"
+   ]
+  }
+ ],
+ "lora": [
+  {
+   "kata": "Apa",
+   "nomor": 43,
+   "jawaban_mentah": "Apa",
+   "kandidat": [
+    "Apa",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 44,
+   "jawaban_mentah": "Apa",
+   "kandidat": [
+    "Apa",
+    "Membaca"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 45,
+   "jawaban_mentah": "Apa",
+   "kandidat": [
+    "Apa",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 46,
+   "jawaban_mentah": "Apa",
+   "kandidat": [
+    "Apa",
+    "Membaca"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 47,
+   "jawaban_mentah": "Apa",
+   "kandidat": [
+    "Apa",
+    "Senang",
+    "Kemana"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 48,
+   "jawaban_mentah": "Apa",
+   "kandidat": [
+    "Apa",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 49,
+   "jawaban_mentah": "Apa",
+   "kandidat": [
+    "Apa",
+    "Mandi",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Apa",
+   "nomor": 50,
+   "jawaban_mentah": "Apa",
+   "kandidat": [
+    "Apa",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 43,
+   "jawaban_mentah": "Apa Kabar",
+   "kandidat": [
+    "Apa Kabar",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 44,
+   "jawaban_mentah": "Apa Kabar",
+   "kandidat": [
+    "Apa Kabar"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 45,
+   "jawaban_mentah": "Apa Kabar",
+   "kandidat": [
+    "Apa Kabar"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 46,
+   "jawaban_mentah": "Apa Kabar",
+   "kandidat": [
+    "Apa Kabar",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 47,
+   "jawaban_mentah": "Apa Kabar",
+   "kandidat": [
+    "Apa Kabar",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 48,
+   "jawaban_mentah": "Apa Kabar",
+   "kandidat": [
+    "Apa Kabar",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 49,
+   "jawaban_mentah": "Apa Kabar",
+   "kandidat": [
+    "Apa Kabar",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Apa Kabar",
+   "nomor": 50,
+   "jawaban_mentah": "Senang",
+   "kandidat": [
+    "Senang",
+    "Apa",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 43,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Berdiri",
+    "Berapa"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 44,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 45,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kemana",
+    "Berapa"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 46,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Berdiri",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 47,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Berdiri",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 48,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kemana",
+    "Berapa"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 49,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kemana",
+    "Berapa"
+   ]
+  },
+  {
+   "kata": "Bagaimana",
+   "nomor": 50,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Kemana",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 43,
+   "jawaban_mentah": "Baik",
+   "kandidat": [
+    "Baik",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 44,
+   "jawaban_mentah": "Baik",
+   "kandidat": [
+    "Baik",
+    "Bagaimana",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 45,
+   "jawaban_mentah": "Baik",
+   "kandidat": [
+    "Baik",
+    "Bagaimana",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 46,
+   "jawaban_mentah": "Baik",
+   "kandidat": [
+    "Baik",
+    "Bagaimana",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 47,
+   "jawaban_mentah": "Baik",
+   "kandidat": [
+    "Baik",
+    "Bagaimana",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 48,
+   "jawaban_mentah": "Baik",
+   "kandidat": [
+    "Baik",
+    "Bagaimana",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 49,
+   "jawaban_mentah": "Baik",
+   "kandidat": [
+    "Baik",
+    "Bagaimana",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Baik",
+   "nomor": 50,
+   "jawaban_mentah": "Baik",
+   "kandidat": [
+    "Baik",
+    "Bagaimana",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 43,
+   "jawaban_mentah": "Belajar",
+   "kandidat": [
+    "Belajar",
+    "Apa",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 44,
+   "jawaban_mentah": "Belajar",
+   "kandidat": [
+    "Belajar",
+    "Bagaimana",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 45,
+   "jawaban_mentah": "Belajar",
+   "kandidat": [
+    "Belajar",
+    "Apa",
+    "Mandi"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 46,
+   "jawaban_mentah": "Belajar",
+   "kandidat": [
+    "Belajar",
+    "Apa",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 47,
+   "jawaban_mentah": "Belajar",
+   "kandidat": [
+    "Belajar",
+    "Apa",
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 48,
+   "jawaban_mentah": "Belajar",
+   "kandidat": [
+    "Belajar",
+    "Pendek",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 49,
+   "jawaban_mentah": "Belajar",
+   "kandidat": [
+    "Belajar",
+    "Apa",
+    "Pendek"
+   ]
+  },
+  {
+   "kata": "Belajar",
+   "nomor": 50,
+   "jawaban_mentah": "Belajar",
+   "kandidat": [
+    "Belajar",
+    "Bagaimana",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 43,
+   "jawaban_mentah": "Berapa",
+   "kandidat": [
+    "Berapa",
+    "Kapan",
+    "Dimana"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 44,
+   "jawaban_mentah": "Berapa",
+   "kandidat": [
+    "Berapa",
+    "Minum",
+    "Dimana"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 45,
+   "jawaban_mentah": "Berapa",
+   "kandidat": [
+    "Berapa",
+    "Kalian",
+    "Minum"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 46,
+   "jawaban_mentah": "Berapa",
+   "kandidat": [
+    "Berapa",
+    "Menulis",
+    "Minum"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 47,
+   "jawaban_mentah": "Berapa",
+   "kandidat": [
+    "Berapa",
+    "Marah",
+    "Dimana"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 48,
+   "jawaban_mentah": "Berapa",
+   "kandidat": [
+    "Berapa",
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 49,
+   "jawaban_mentah": "Berapa",
+   "kandidat": [
+    "Berapa",
+    "Dimana",
+    "Kalian"
+   ]
+  },
+  {
+   "kata": "Berapa",
+   "nomor": 50,
+   "jawaban_mentah": "Berapa",
+   "kandidat": [
+    "Berapa",
+    "Marah",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 43,
+   "jawaban_mentah": "Membaca",
+   "kandidat": [
+    "Membaca",
+    "Berdiri",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 44,
+   "jawaban_mentah": "Bagaimana",
+   "kandidat": [
+    "Bagaimana",
+    "Berdiri",
+    "Baik"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 45,
+   "jawaban_mentah": "Berdiri",
+   "kandidat": [
+    "Berdiri",
+    "Bagaimana",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 46,
+   "jawaban_mentah": "Berdiri",
+   "kandidat": [
+    "Berdiri",
+    "Bingung",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 47,
+   "jawaban_mentah": "Berdiri",
+   "kandidat": [
+    "Berdiri",
+    "Bagaimana",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 48,
+   "jawaban_mentah": "Berdiri",
+   "kandidat": [
+    "Berdiri",
+    "Senang",
+    "Berapa"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 49,
+   "jawaban_mentah": "Berdiri",
+   "kandidat": [
+    "Berdiri",
+    "Bagaimana",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Berdiri",
+   "nomor": 50,
+   "jawaban_mentah": "Berdiri",
+   "kandidat": [
+    "Berdiri",
+    "Senang",
+    "Berapa"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 43,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 44,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Membaca",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 45,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Membaca"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 46,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 47,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Membaca"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 48,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Membaca",
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 49,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Membaca",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Bingung",
+   "nomor": 50,
+   "jawaban_mentah": "Bingung",
+   "kandidat": [
+    "Bingung",
+    "Membaca"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 43,
+   "jawaban_mentah": "Dia",
+   "kandidat": [
+    "Dia",
+    "Dimana"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 44,
+   "jawaban_mentah": "Dia",
+   "kandidat": [
+    "Dia",
+    "Dimana",
+    "Duduk"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 45,
+   "jawaban_mentah": "Dia",
+   "kandidat": [
+    "Dia",
+    "Dimana",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 46,
+   "jawaban_mentah": "Dimana",
+   "kandidat": [
+    "Dimana",
+    "Dia",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 47,
+   "jawaban_mentah": "Dia",
+   "kandidat": [
+    "Dia",
+    "Dimana"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 48,
+   "jawaban_mentah": "Dimana",
+   "kandidat": [
+    "Dimana",
+    "Duduk",
+    "Dia"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 49,
+   "jawaban_mentah": "Dimana",
+   "kandidat": [
+    "Dimana",
+    "Duduk",
+    "Dia"
+   ]
+  },
+  {
+   "kata": "Dia",
+   "nomor": 50,
+   "jawaban_mentah": "Dia",
+   "kandidat": [
+    "Dia",
+    "Kita",
+    "Dimana"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 43,
+   "jawaban_mentah": "Dia",
+   "kandidat": [
+    "Dia",
+    "Dimana"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 44,
+   "jawaban_mentah": "Dimana",
+   "kandidat": [
+    "Dimana",
+    "Dia",
+    "Kalian"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 45,
+   "jawaban_mentah": "Dia",
+   "kandidat": [
+    "Dia",
+    "Dimana"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 46,
+   "jawaban_mentah": "Dimana",
+   "kandidat": [
+    "Dimana",
+    "Duduk",
+    "Dia"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 47,
+   "jawaban_mentah": "Dimana",
+   "kandidat": [
+    "Dimana",
+    "Duduk"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 48,
+   "jawaban_mentah": "Kita",
+   "kandidat": [
+    "Kita",
+    "Kalian",
+    "Dimana"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 49,
+   "jawaban_mentah": "Dimana",
+   "kandidat": [
+    "Dimana",
+    "Duduk",
+    "Dia"
+   ]
+  },
+  {
+   "kata": "Dimana",
+   "nomor": 50,
+   "jawaban_mentah": "Dimana",
+   "kandidat": [
+    "Dimana",
+    "Dia"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 43,
+   "jawaban_mentah": "Duduk",
+   "kandidat": [
+    "Duduk",
+    "Mereka"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 44,
+   "jawaban_mentah": "Duduk",
+   "kandidat": [
+    "Duduk",
+    "Mereka"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 45,
+   "jawaban_mentah": "Duduk",
+   "kandidat": [
+    "Duduk",
+    "Mereka"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 46,
+   "jawaban_mentah": "Duduk",
+   "kandidat": [
+    "Duduk",
+    "Mereka",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 47,
+   "jawaban_mentah": "Duduk",
+   "kandidat": [
+    "Duduk",
+    "Mereka",
+    "Minum"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 48,
+   "jawaban_mentah": "Duduk",
+   "kandidat": [
+    "Duduk",
+    "Tinggi",
+    "Dimana"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 49,
+   "jawaban_mentah": "Mereka",
+   "kandidat": [
+    "Mereka",
+    "Duduk",
+    "Kalian"
+   ]
+  },
+  {
+   "kata": "Duduk",
+   "nomor": 50,
+   "jawaban_mentah": "Duduk",
+   "kandidat": [
+    "Duduk",
+    "Mereka"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 43,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Berdiri",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 44,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Berdiri",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 45,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 46,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Marah",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 47,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Marah",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 48,
+   "jawaban_mentah": "Marah",
+   "kandidat": [
+    "Marah",
+    "Berdiri",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 49,
+   "jawaban_mentah": "Halo",
+   "kandidat": [
+    "Halo",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Halo",
+   "nomor": 50,
+   "jawaban_mentah": "Marah",
+   "kandidat": [
+    "Marah",
+    "Halo",
+    "Berapa"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 43,
+   "jawaban_mentah": "Kalian",
+   "kandidat": [
+    "Kalian",
+    "Kemana",
+    "Kamu"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 44,
+   "jawaban_mentah": "Kalian",
+   "kandidat": [
+    "Kalian",
+    "Minum",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 45,
+   "jawaban_mentah": "Kalian",
+   "kandidat": [
+    "Kalian",
+    "Kita",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 46,
+   "jawaban_mentah": "Kalian",
+   "kandidat": [
+    "Kalian",
+    "Kita",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 47,
+   "jawaban_mentah": "Kalian",
+   "kandidat": [
+    "Kalian",
+    "Kami",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 48,
+   "jawaban_mentah": "Kalian",
+   "kandidat": [
+    "Kalian",
+    "Kami",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 49,
+   "jawaban_mentah": "Kalian",
+   "kandidat": [
+    "Kalian",
+    "Kemana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kalian",
+   "nomor": 50,
+   "jawaban_mentah": "Kalian",
+   "kandidat": [
+    "Kalian",
+    "Kemana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 43,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 44,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 45,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 46,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Kalian",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 47,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Kalian",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 48,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Kemana",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 49,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Kami",
+   "nomor": 50,
+   "jawaban_mentah": "Kami",
+   "kandidat": [
+    "Kami",
+    "Kita",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 43,
+   "jawaban_mentah": "Kamu",
+   "kandidat": [
+    "Kamu",
+    "Kami",
+    "Kalian"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 44,
+   "jawaban_mentah": "Kamu",
+   "kandidat": [
+    "Kamu",
+    "Kita",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 45,
+   "jawaban_mentah": "Kamu",
+   "kandidat": [
+    "Kamu",
+    "Kami",
+    "Kalian"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 46,
+   "jawaban_mentah": "Kamu",
+   "kandidat": [
+    "Kamu",
+    "Kalian",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 47,
+   "jawaban_mentah": "Kamu",
+   "kandidat": [
+    "Kamu",
+    "Kami",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 48,
+   "jawaban_mentah": "Kamu",
+   "kandidat": [
+    "Kamu",
+    "Dimana",
+    "Dia"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 49,
+   "jawaban_mentah": "Kamu",
+   "kandidat": [
+    "Kamu",
+    "Kami",
+    "Kita"
+   ]
+  },
+  {
+   "kata": "Kamu",
+   "nomor": 50,
+   "jawaban_mentah": "Kamu",
+   "kandidat": [
+    "Kamu",
+    "Kalian",
+    "Dimana"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 43,
+   "jawaban_mentah": "Kapan",
+   "kandidat": [
+    "Kapan",
+    "Kemana",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 44,
+   "jawaban_mentah": "Kapan",
+   "kandidat": [
+    "Kapan",
+    "Apa Kabar",
+    "Kemana"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 45,
+   "jawaban_mentah": "Kapan",
+   "kandidat": [
+    "Kapan",
+    "Kemana",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 46,
+   "jawaban_mentah": "Kapan",
+   "kandidat": [
+    "Kapan",
+    "Bagaimana",
+    "Berapa"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 47,
+   "jawaban_mentah": "Kapan",
+   "kandidat": [
+    "Kapan",
+    "Kemana",
+    "Berapa"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 48,
+   "jawaban_mentah": "Kapan",
+   "kandidat": [
+    "Kapan",
+    "Kemana",
+    "Berapa"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 49,
+   "jawaban_mentah": "Kapan",
+   "kandidat": [
+    "Kapan",
+    "Kemana",
+    "Berapa"
+   ]
+  },
+  {
+   "kata": "Kapan",
+   "nomor": 50,
+   "jawaban_mentah": "Kapan",
+   "kandidat": [
+    "Kapan",
+    "Apa Kabar",
+    "Kemana"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 43,
+   "jawaban_mentah": "Kemana",
+   "kandidat": [
+    "Kemana",
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 44,
+   "jawaban_mentah": "Kemana",
+   "kandidat": [
+    "Kemana",
+    "Bagaimana",
+    "Berapa"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 45,
+   "jawaban_mentah": "Kemana",
+   "kandidat": [
+    "Kemana",
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 46,
+   "jawaban_mentah": "Kemana",
+   "kandidat": [
+    "Kemana",
+    "Kapan",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 47,
+   "jawaban_mentah": "Kemana",
+   "kandidat": [
+    "Kemana",
+    "Bagaimana",
+    "Berapa"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 48,
+   "jawaban_mentah": "Kemana",
+   "kandidat": [
+    "Kemana",
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 49,
+   "jawaban_mentah": "Kemana",
+   "kandidat": [
+    "Kemana",
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kemana",
+   "nomor": 50,
+   "jawaban_mentah": "Kemana",
+   "kandidat": [
+    "Kemana",
+    "Bagaimana",
+    "Kapan"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 43,
+   "jawaban_mentah": "Kita",
+   "kandidat": [
+    "Kita",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 44,
+   "jawaban_mentah": "Kita",
+   "kandidat": [
+    "Kita",
+    "Kamu",
+    "Kalian"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 45,
+   "jawaban_mentah": "Kita",
+   "kandidat": [
+    "Kita",
+    "Kami",
+    "Kalian"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 46,
+   "jawaban_mentah": "Kita",
+   "kandidat": [
+    "Kita",
+    "Kami",
+    "Kalian"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 47,
+   "jawaban_mentah": "Kita",
+   "kandidat": [
+    "Kita",
+    "Kami",
+    "Kalian"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 48,
+   "jawaban_mentah": "Kita",
+   "kandidat": [
+    "Kita",
+    "Kami",
+    "Kamu"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 49,
+   "jawaban_mentah": "Kita",
+   "kandidat": [
+    "Kita",
+    "Kalian",
+    "Kami"
+   ]
+  },
+  {
+   "kata": "Kita",
+   "nomor": 50,
+   "jawaban_mentah": "Kita",
+   "kandidat": [
+    "Kita",
+    "Kami",
+    "Kamu"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 43,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Siang",
+    "Selamat Malam"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 44,
+   "jawaban_mentah": "Makan",
+   "kandidat": [
+    "Makan",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 45,
+   "jawaban_mentah": "Makan",
+   "kandidat": [
+    "Makan",
+    "Melihat",
+    "Menulis"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 46,
+   "jawaban_mentah": "Makan",
+   "kandidat": [
+    "Makan",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 47,
+   "jawaban_mentah": "Makan",
+   "kandidat": [
+    "Makan",
+    "Selamat Siang",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 48,
+   "jawaban_mentah": "Makan",
+   "kandidat": [
+    "Makan",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 49,
+   "jawaban_mentah": "Makan",
+   "kandidat": [
+    "Makan",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Makan",
+   "nomor": 50,
+   "jawaban_mentah": "Makan",
+   "kandidat": [
+    "Makan",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 43,
+   "jawaban_mentah": "Mandi",
+   "kandidat": [
+    "Mandi"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 44,
+   "jawaban_mentah": "Mandi",
+   "kandidat": [
+    "Mandi"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 45,
+   "jawaban_mentah": "Mandi",
+   "kandidat": [
+    "Mandi",
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 46,
+   "jawaban_mentah": "Mandi",
+   "kandidat": [
+    "Mandi",
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 47,
+   "jawaban_mentah": "Mandi",
+   "kandidat": [
+    "Mandi",
+    "Tinggi",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 48,
+   "jawaban_mentah": "Mandi",
+   "kandidat": [
+    "Mandi"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 49,
+   "jawaban_mentah": "Mandi",
+   "kandidat": [
+    "Mandi"
+   ]
+  },
+  {
+   "kata": "Mandi",
+   "nomor": 50,
+   "jawaban_mentah": "Mandi",
+   "kandidat": [
+    "Mandi"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 43,
+   "jawaban_mentah": "Marah",
+   "kandidat": [
+    "Marah",
+    "Halo",
+    "Kemana"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 44,
+   "jawaban_mentah": "Marah",
+   "kandidat": [
+    "Marah",
+    "Halo",
+    "Minum"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 45,
+   "jawaban_mentah": "Marah",
+   "kandidat": [
+    "Marah",
+    "Minum",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 46,
+   "jawaban_mentah": "Marah",
+   "kandidat": [
+    "Marah",
+    "Minum",
+    "Halo"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 47,
+   "jawaban_mentah": "Marah",
+   "kandidat": [
+    "Marah",
+    "Ramah",
+    "Mandi"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 48,
+   "jawaban_mentah": "Marah",
+   "kandidat": [
+    "Marah",
+    "Mandi",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 49,
+   "jawaban_mentah": "Marah",
+   "kandidat": [
+    "Marah",
+    "Mandi"
+   ]
+  },
+  {
+   "kata": "Marah",
+   "nomor": 50,
+   "jawaban_mentah": "Marah",
+   "kandidat": [
+    "Marah",
+    "Mandi"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 43,
+   "jawaban_mentah": "Melihat",
+   "kandidat": [
+    "Melihat",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 44,
+   "jawaban_mentah": "Melihat",
+   "kandidat": [
+    "Melihat",
+    "Selamat Siang",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 45,
+   "jawaban_mentah": "Melihat",
+   "kandidat": [
+    "Melihat",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 46,
+   "jawaban_mentah": "Melihat",
+   "kandidat": [
+    "Melihat",
+    "Selamat Siang",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 47,
+   "jawaban_mentah": "Melihat",
+   "kandidat": [
+    "Melihat",
+    "Membaca"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 48,
+   "jawaban_mentah": "Melihat",
+   "kandidat": [
+    "Melihat",
+    "Selamat Siang",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 49,
+   "jawaban_mentah": "Melihat",
+   "kandidat": [
+    "Melihat",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Melihat",
+   "nomor": 50,
+   "jawaban_mentah": "Melihat",
+   "kandidat": [
+    "Melihat",
+    "Membaca"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 43,
+   "jawaban_mentah": "Membaca",
+   "kandidat": [
+    "Membaca",
+    "Berdiri",
+    "Menulis"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 44,
+   "jawaban_mentah": "Membaca",
+   "kandidat": [
+    "Membaca",
+    "Melihat",
+    "Menulis"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 45,
+   "jawaban_mentah": "Membaca",
+   "kandidat": [
+    "Membaca",
+    "Berdiri",
+    "Menulis"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 46,
+   "jawaban_mentah": "Membaca",
+   "kandidat": [
+    "Membaca"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 47,
+   "jawaban_mentah": "Membaca",
+   "kandidat": [
+    "Membaca",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 48,
+   "jawaban_mentah": "Membaca",
+   "kandidat": [
+    "Membaca",
+    "Menulis",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 49,
+   "jawaban_mentah": "Membaca",
+   "kandidat": [
+    "Membaca",
+    "Menulis",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Membaca",
+   "nomor": 50,
+   "jawaban_mentah": "Membaca",
+   "kandidat": [
+    "Membaca",
+    "Berdiri",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 43,
+   "jawaban_mentah": "Menulis",
+   "kandidat": [
+    "Menulis",
+    "Membaca"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 44,
+   "jawaban_mentah": "Menulis",
+   "kandidat": [
+    "Menulis",
+    "Membaca",
+    "Mereka"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 45,
+   "jawaban_mentah": "Menulis",
+   "kandidat": [
+    "Menulis",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 46,
+   "jawaban_mentah": "Menulis",
+   "kandidat": [
+    "Menulis",
+    "Membaca"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 47,
+   "jawaban_mentah": "Menulis",
+   "kandidat": [
+    "Menulis",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 48,
+   "jawaban_mentah": "Menulis",
+   "kandidat": [
+    "Menulis",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 49,
+   "jawaban_mentah": "Menulis",
+   "kandidat": [
+    "Menulis",
+    "Membaca",
+    "Minum"
+   ]
+  },
+  {
+   "kata": "Menulis",
+   "nomor": 50,
+   "jawaban_mentah": "Menulis",
+   "kandidat": [
+    "Menulis",
+    "Melihat",
+    "Membaca"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 43,
+   "jawaban_mentah": "Mereka",
+   "kandidat": [
+    "Mereka",
+    "Duduk"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 44,
+   "jawaban_mentah": "Mereka",
+   "kandidat": [
+    "Mereka",
+    "Kalian",
+    "Duduk"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 45,
+   "jawaban_mentah": "Mereka",
+   "kandidat": [
+    "Mereka",
+    "Duduk",
+    "Kalian"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 46,
+   "jawaban_mentah": "Mereka",
+   "kandidat": [
+    "Mereka",
+    "Menulis",
+    "Minum"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 47,
+   "jawaban_mentah": "Mereka",
+   "kandidat": [
+    "Mereka",
+    "Menulis"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 48,
+   "jawaban_mentah": "Mereka",
+   "kandidat": [
+    "Mereka",
+    "Menulis"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 49,
+   "jawaban_mentah": "Mereka",
+   "kandidat": [
+    "Mereka",
+    "Menulis",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Mereka",
+   "nomor": 50,
+   "jawaban_mentah": "Mereka",
+   "kandidat": [
+    "Mereka",
+    "Menulis",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 43,
+   "jawaban_mentah": "Minum",
+   "kandidat": [
+    "Minum",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 44,
+   "jawaban_mentah": "Minum",
+   "kandidat": [
+    "Minum"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 45,
+   "jawaban_mentah": "Minum",
+   "kandidat": [
+    "Minum",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 46,
+   "jawaban_mentah": "Minum",
+   "kandidat": [
+    "Minum",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 47,
+   "jawaban_mentah": "Minum",
+   "kandidat": [
+    "Minum",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 48,
+   "jawaban_mentah": "Minum",
+   "kandidat": [
+    "Minum",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 49,
+   "jawaban_mentah": "Minum",
+   "kandidat": [
+    "Minum",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Minum",
+   "nomor": 50,
+   "jawaban_mentah": "Minum",
+   "kandidat": [
+    "Minum",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 43,
+   "jawaban_mentah": "Pendek",
+   "kandidat": [
+    "Pendek"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 44,
+   "jawaban_mentah": "Pendek",
+   "kandidat": [
+    "Pendek",
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 45,
+   "jawaban_mentah": "Pendek",
+   "kandidat": [
+    "Pendek"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 46,
+   "jawaban_mentah": "Pendek",
+   "kandidat": [
+    "Pendek"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 47,
+   "jawaban_mentah": "Apa",
+   "kandidat": [
+    "Apa",
+    "Pendek",
+    "Apa Kabar"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 48,
+   "jawaban_mentah": "Pendek",
+   "kandidat": [
+    "Pendek",
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 49,
+   "jawaban_mentah": "Pendek",
+   "kandidat": [
+    "Pendek",
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Pendek",
+   "nomor": 50,
+   "jawaban_mentah": "Pendek",
+   "kandidat": [
+    "Pendek",
+    "Apa",
+    "Mandi"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 43,
+   "jawaban_mentah": "Ramah",
+   "kandidat": [
+    "Ramah"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 44,
+   "jawaban_mentah": "Ramah",
+   "kandidat": [
+    "Ramah",
+    "Berdiri",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 45,
+   "jawaban_mentah": "Ramah",
+   "kandidat": [
+    "Ramah",
+    "Marah",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 46,
+   "jawaban_mentah": "Ramah",
+   "kandidat": [
+    "Ramah"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 47,
+   "jawaban_mentah": "Ramah",
+   "kandidat": [
+    "Ramah",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 48,
+   "jawaban_mentah": "Ramah",
+   "kandidat": [
+    "Ramah",
+    "Minum"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 49,
+   "jawaban_mentah": "Ramah",
+   "kandidat": [
+    "Ramah",
+    "Mereka",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Ramah",
+   "nomor": 50,
+   "jawaban_mentah": "Ramah",
+   "kandidat": [
+    "Ramah",
+    "Tidur",
+    "Membaca"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 43,
+   "jawaban_mentah": "Sabar",
+   "kandidat": [
+    "Sabar"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 44,
+   "jawaban_mentah": "Sabar",
+   "kandidat": [
+    "Sabar",
+    "Sedih",
+    "Saya"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 45,
+   "jawaban_mentah": "Sabar",
+   "kandidat": [
+    "Sabar",
+    "Sedih"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 46,
+   "jawaban_mentah": "Sabar",
+   "kandidat": [
+    "Sabar",
+    "Sedih"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 47,
+   "jawaban_mentah": "Sabar",
+   "kandidat": [
+    "Sabar",
+    "Sedih"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 48,
+   "jawaban_mentah": "Sabar",
+   "kandidat": [
+    "Sabar",
+    "Sedih"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 49,
+   "jawaban_mentah": "Sabar",
+   "kandidat": [
+    "Sabar",
+    "Sedih"
+   ]
+  },
+  {
+   "kata": "Sabar",
+   "nomor": 50,
+   "jawaban_mentah": "Sabar",
+   "kandidat": [
+    "Sabar",
+    "Sedih"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 43,
+   "jawaban_mentah": "Saya",
+   "kandidat": [
+    "Saya",
+    "Sedih",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 44,
+   "jawaban_mentah": "Saya",
+   "kandidat": [
+    "Saya",
+    "Sedih",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 45,
+   "jawaban_mentah": "Saya",
+   "kandidat": [
+    "Saya",
+    "Sedih",
+    "Sabar"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 46,
+   "jawaban_mentah": "Saya",
+   "kandidat": [
+    "Saya",
+    "Sabar",
+    "Sedih"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 47,
+   "jawaban_mentah": "Saya",
+   "kandidat": [
+    "Saya",
+    "Sedih",
+    "Sabar"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 48,
+   "jawaban_mentah": "Saya",
+   "kandidat": [
+    "Saya",
+    "Sedih",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 49,
+   "jawaban_mentah": "Saya",
+   "kandidat": [
+    "Saya",
+    "Sedih",
+    "Sabar"
+   ]
+  },
+  {
+   "kata": "Saya",
+   "nomor": 50,
+   "jawaban_mentah": "Saya",
+   "kandidat": [
+    "Saya",
+    "Sedih",
+    "Sabar"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 43,
+   "jawaban_mentah": "Sedih",
+   "kandidat": [
+    "Sedih",
+    "Siapa",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 44,
+   "jawaban_mentah": "Sedih",
+   "kandidat": [
+    "Sedih",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 45,
+   "jawaban_mentah": "Sedih",
+   "kandidat": [
+    "Sedih",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 46,
+   "jawaban_mentah": "Sedih",
+   "kandidat": [
+    "Sedih",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 47,
+   "jawaban_mentah": "Sedih",
+   "kandidat": [
+    "Sedih",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 48,
+   "jawaban_mentah": "Sedih",
+   "kandidat": [
+    "Sedih",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 49,
+   "jawaban_mentah": "Sedih",
+   "kandidat": [
+    "Sedih",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Sedih",
+   "nomor": 50,
+   "jawaban_mentah": "Sedih",
+   "kandidat": [
+    "Sedih",
+    "Selamat Sore",
+    "Senang"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 43,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Pagi",
+    "Selamat Malam"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 44,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Siang",
+    "Selamat Pagi"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 45,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Pagi",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 46,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Siang",
+    "Selamat Pagi"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 47,
+   "jawaban_mentah": "Selamat Pagi",
+   "kandidat": [
+    "Selamat Pagi",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 48,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Pagi",
+    "Selamat Malam"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 49,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Pagi",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Selamat Malam",
+   "nomor": 50,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Pagi",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 43,
+   "jawaban_mentah": "Selamat Pagi",
+   "kandidat": [
+    "Selamat Pagi",
+    "Selamat Malam",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 44,
+   "jawaban_mentah": "Selamat Pagi",
+   "kandidat": [
+    "Selamat Pagi",
+    "Selamat Malam",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 45,
+   "jawaban_mentah": "Selamat Pagi",
+   "kandidat": [
+    "Selamat Pagi",
+    "Selamat Siang",
+    "Selamat Malam"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 46,
+   "jawaban_mentah": "Selamat Pagi",
+   "kandidat": [
+    "Selamat Pagi",
+    "Selamat Siang",
+    "Selamat Malam"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 47,
+   "jawaban_mentah": "Selamat Pagi",
+   "kandidat": [
+    "Selamat Pagi",
+    "Selamat Malam",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 48,
+   "jawaban_mentah": "Selamat Pagi",
+   "kandidat": [
+    "Selamat Pagi",
+    "Selamat Malam",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 49,
+   "jawaban_mentah": "Selamat Pagi",
+   "kandidat": [
+    "Selamat Pagi",
+    "Selamat Malam",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Selamat Pagi",
+   "nomor": 50,
+   "jawaban_mentah": "Selamat Siang",
+   "kandidat": [
+    "Selamat Siang",
+    "Selamat Sore",
+    "Selamat Pagi"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 43,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Pagi",
+    "Selamat Malam"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 44,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Siang",
+    "Selamat Malam"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 45,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Malam",
+    "Selamat Pagi"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 46,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Siang",
+    "Selamat Pagi"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 47,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Siang",
+    "Selamat Malam"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 48,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Siang",
+    "Selamat Malam"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 49,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Pagi",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Selamat Siang",
+   "nomor": 50,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Siang",
+    "Selamat Pagi"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 43,
+   "jawaban_mentah": "Selamat Malam",
+   "kandidat": [
+    "Selamat Malam",
+    "Selamat Pagi",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 44,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Pagi",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 45,
+   "jawaban_mentah": "Selamat Malam",
+   "kandidat": [
+    "Selamat Malam",
+    "Selamat Sore",
+    "Selamat Pagi"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 46,
+   "jawaban_mentah": "Selamat Pagi",
+   "kandidat": [
+    "Selamat Pagi",
+    "Selamat Malam",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 47,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Malam",
+    "Selamat Pagi"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 48,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Siang",
+    "Selamat Pagi"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 49,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Siang",
+    "Selamat Malam"
+   ]
+  },
+  {
+   "kata": "Selamat Sore",
+   "nomor": 50,
+   "jawaban_mentah": "Selamat Sore",
+   "kandidat": [
+    "Selamat Sore",
+    "Selamat Pagi",
+    "Selamat Malam"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 43,
+   "jawaban_mentah": "Senang",
+   "kandidat": [
+    "Senang",
+    "Berdiri",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 44,
+   "jawaban_mentah": "Senang",
+   "kandidat": [
+    "Senang",
+    "Sedih",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 45,
+   "jawaban_mentah": "Senang",
+   "kandidat": [
+    "Senang",
+    "Bagaimana",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 46,
+   "jawaban_mentah": "Senang",
+   "kandidat": [
+    "Senang",
+    "Bagaimana",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 47,
+   "jawaban_mentah": "Senang",
+   "kandidat": [
+    "Senang",
+    "Bagaimana",
+    "Berdiri"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 48,
+   "jawaban_mentah": "Senang",
+   "kandidat": [
+    "Senang",
+    "Berdiri",
+    "Apa"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 49,
+   "jawaban_mentah": "Senang",
+   "kandidat": [
+    "Senang",
+    "Berdiri",
+    "Bagaimana"
+   ]
+  },
+  {
+   "kata": "Senang",
+   "nomor": 50,
+   "jawaban_mentah": "Senang",
+   "kandidat": [
+    "Senang",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 43,
+   "jawaban_mentah": "Siapa",
+   "kandidat": [
+    "Siapa",
+    "Terima Kasih"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 44,
+   "jawaban_mentah": "Siapa",
+   "kandidat": [
+    "Siapa",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 45,
+   "jawaban_mentah": "Siapa",
+   "kandidat": [
+    "Siapa",
+    "Selamat Sore",
+    "Selamat Siang"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 46,
+   "jawaban_mentah": "Siapa",
+   "kandidat": [
+    "Siapa",
+    "Selamat Siang",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 47,
+   "jawaban_mentah": "Siapa",
+   "kandidat": [
+    "Siapa",
+    "Selamat Siang",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 48,
+   "jawaban_mentah": "Siapa",
+   "kandidat": [
+    "Siapa",
+    "Selamat Siang",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 49,
+   "jawaban_mentah": "Siapa",
+   "kandidat": [
+    "Siapa",
+    "Selamat Siang",
+    "Selamat Sore"
+   ]
+  },
+  {
+   "kata": "Siapa",
+   "nomor": 50,
+   "jawaban_mentah": "Siapa",
+   "kandidat": [
+    "Siapa",
+    "Selamat Siang",
+    "Selamat Malam"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 43,
+   "jawaban_mentah": "Terima Kasih",
+   "kandidat": [
+    "Terima Kasih",
+    "Tidur"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 44,
+   "jawaban_mentah": "Terima Kasih",
+   "kandidat": [
+    "Terima Kasih",
+    "Tidur"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 45,
+   "jawaban_mentah": "Terima Kasih",
+   "kandidat": [
+    "Terima Kasih",
+    "Tidur"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 46,
+   "jawaban_mentah": "Terima Kasih",
+   "kandidat": [
+    "Terima Kasih",
+    "Tidur",
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 47,
+   "jawaban_mentah": "Terima Kasih",
+   "kandidat": [
+    "Terima Kasih",
+    "Tidur",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 48,
+   "jawaban_mentah": "Terima Kasih",
+   "kandidat": [
+    "Terima Kasih",
+    "Tidur"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 49,
+   "jawaban_mentah": "Terima Kasih",
+   "kandidat": [
+    "Terima Kasih",
+    "Tidur"
+   ]
+  },
+  {
+   "kata": "Terima Kasih",
+   "nomor": 50,
+   "jawaban_mentah": "Terima Kasih",
+   "kandidat": [
+    "Terima Kasih",
+    "Tidur",
+    "Marah"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 43,
+   "jawaban_mentah": "Tidur",
+   "kandidat": [
+    "Tidur",
+    "Terima Kasih"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 44,
+   "jawaban_mentah": "Tidur",
+   "kandidat": [
+    "Tidur",
+    "Terima Kasih"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 45,
+   "jawaban_mentah": "Tidur",
+   "kandidat": [
+    "Tidur",
+    "Terima Kasih"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 46,
+   "jawaban_mentah": "Tidur",
+   "kandidat": [
+    "Tidur",
+    "Terima Kasih"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 47,
+   "jawaban_mentah": "Tidur",
+   "kandidat": [
+    "Tidur"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 48,
+   "jawaban_mentah": "Tidur",
+   "kandidat": [
+    "Tidur",
+    "Terima Kasih"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 49,
+   "jawaban_mentah": "Tidur",
+   "kandidat": [
+    "Tidur",
+    "Duduk"
+   ]
+  },
+  {
+   "kata": "Tidur",
+   "nomor": 50,
+   "jawaban_mentah": "Tidur",
+   "kandidat": [
+    "Tidur",
+    "Duduk"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 43,
+   "jawaban_mentah": "Tinggi",
+   "kandidat": [
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 44,
+   "jawaban_mentah": "Tinggi",
+   "kandidat": [
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 45,
+   "jawaban_mentah": "Tinggi",
+   "kandidat": [
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 46,
+   "jawaban_mentah": "Tinggi",
+   "kandidat": [
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 47,
+   "jawaban_mentah": "Tinggi",
+   "kandidat": [
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 48,
+   "jawaban_mentah": "Tinggi",
+   "kandidat": [
+    "Tinggi",
+    "Pendek",
+    "Terima Kasih"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 49,
+   "jawaban_mentah": "Tinggi",
+   "kandidat": [
+    "Tinggi"
+   ]
+  },
+  {
+   "kata": "Tinggi",
+   "nomor": 50,
+   "jawaban_mentah": "Tinggi",
+   "kandidat": [
+    "Tinggi",
+    "Pendek"
+   ]
+  }
+ ]
+}

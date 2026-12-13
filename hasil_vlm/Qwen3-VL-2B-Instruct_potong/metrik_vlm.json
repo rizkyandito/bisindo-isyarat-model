@@ -1,0 +1,62 @@
+{
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "uji_cepat": false,
+  "berat": {
+    "parameter_miliar": 2.44,
+    "ukuran_file_asli_gb": 4.26,
+    "memori_model_dimuat_gb": 1.54,
+    "token_per_gambar": 294,
+    "token_per_permintaan": 538,
+    "memori_gpu_puncak_gb": 7.51,
+    "detik_per_video": 0.73,
+    "ukuran_adaptor_lora_mb": 69.8
+  },
+  "pengaturan": {
+    "n_frame": 8,
+    "grid": "4x2",
+    "ukuran_sel": [
+      168,
+      224
+    ],
+    "potong_tubuh": true,
+    "kuantisasi_4bit": true,
+    "epoch": 2,
+    "lr": 0.0002,
+    "lora_r": 16,
+    "batch_efektif": 16,
+    "jumlah_latih": 1400,
+    "menit_latih": 33.3,
+    "gpu": "Tesla T4"
+  },
+  "zero_shot": {
+    "akurasi_top1": 0.05,
+    "akurasi_top3": 0.1094,
+    "f1_makro": 0.0263,
+    "jawaban_tidak_valid": 0.0,
+    "jumlah_uji": 320,
+    "detik_per_video": 0.41,
+    "memori_gpu_puncak_gb": 4.0
+  },
+  "lora_validasi": {
+    "akurasi_top1": 0.9036,
+    "akurasi_top3": 0.9821,
+    "f1_makro": 0.8954,
+    "jawaban_tidak_valid": 0.0,
+    "jumlah_uji": 280,
+    "detik_per_video": 0.73,
+    "memori_gpu_puncak_gb": 7.51
+  },
+  "lora_uji": {
+    "akurasi_top1": 0.8938,
+    "akurasi_top3": 0.9656,
+    "f1_makro": 0.8861,
+    "jawaban_tidak_valid": 0.0,
+    "jumlah_uji": 320,
+    "detik_per_video": 0.73,
+    "memori_gpu_puncak_gb": 7.51
+  },
+  "bigru_pembanding": {
+    "akurasi_top1": 0.9844,
+    "f1_makro": 0.9845
+  }
+}

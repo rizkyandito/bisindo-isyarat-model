@@ -38,6 +38,9 @@ Kenapa "bermakna": satu gerakan bisa berarti lain tergantung konteks. Contoh dar
 | `PANDUAN_REKAM_VIDEO.md` | cara merekam dan menamai video untuk uji pengguna |
 | `beri_nama_video.py` | ganti nama video HP (IMG_xxxx) jadi nama kata sesuai urutan rekaman |
 | `buat_notebook_vlm.py` | sumber kedua notebook VLM (ubah di sini lalu `python buat_notebook_vlm.py`) |
+| `Server_Qwen_Colab.ipynb` | **server Qwen untuk web**: nyalakan di Colab, keluar link web siap pakai (+ QR) |
+| `space_qwen/app.py` | kode server Qwen (Gradio): grid 8 frame → Qwen3-VL + LoRA → 3 kandidat + peluang |
+| `buat_notebook_server.py` | sumber `Server_Qwen_Colab.ipynb` (menanam `space_qwen/app.py`) |
 
 ## Langkah
 
@@ -112,6 +115,26 @@ Bila video sudah siap sebelum melatih, bagian 7 notebook latih langsung menjalan
 
 Model VLM tidak dijalankan di Vercel, karena Vercel tidak punya GPU dan memorinya terbatas. Bila dipasang di web,
 VLM ditaruh di server GPU terpisah (mis. Hugging Face Space), dan web hanya mengirim grid gambar.
+
+### Hasil Qwen3-VL-2B (Colab T4)
+
+| Model | Top-1 | Top-3 | F1 makro |
+|---|---|---|---|
+| Qwen3-VL-2B zero-shot | 5,0 % | 10,9 % | 0,026 |
+| Qwen3-VL-2B + LoRA | 89,4 % | 96,6 % | 0,886 |
+| BiGRU (model sendiri) | 98,4 % | – | 0,985 |
+
+Adaptor LoRA: https://huggingface.co/Rizkyandito/bisindo-qwen3vl-2b-lora
+
+### Menyambungkan Qwen ke web (tanpa biaya)
+
+Space Hugging Face yang menjalankan model kini butuh langganan PRO, jadi server Qwen dinyalakan di Colab saat
+diperlukan (demo, user testing): buka
+https://colab.research.google.com/github/rizkyandito/bisindo-isyarat-model/blob/main/Server_Qwen_Colab.ipynb →
+*T4 GPU* → *Run all*. Notebook mencetak link web `…vercel.app/#/chat?qwen=https://xxxx.gradio.live` (+ QR).
+Browser pengguna memanggil server Qwen langsung (tidak lewat Vercel), jadi tidak terkena batas waktu Vercel.
+Selama notebook mati, web menampilkan "Server Qwen tidak aktif". Bila nanti berlangganan PRO, `space_qwen/`
+bisa diunggah apa adanya sebagai Space (ZeroGPU) dan link `?qwen=https://<user>-<space>.hf.space` dipakai permanen.
 
 ## Catatan repo
 

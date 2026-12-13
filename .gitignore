@@ -19,3 +19,8 @@ models/*.task
 grid_vlm/
 ckpt_vlm/
 hasil_vlm/adaptor_lora/
+# hasil Colab: adaptor (ada di Hugging Face) dan uji pengguna (berisi wajah peserta, jangan dipublikasikan)
+hasil_vlm/**/adaptor_lora/
+hasil_vlm/**/uji_pengguna/
+space_qwen/adaptor_lora/
+*.task
