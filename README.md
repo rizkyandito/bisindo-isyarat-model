@@ -131,10 +131,12 @@ Adaptor LoRA: https://huggingface.co/Rizkyandito/bisindo-qwen3vl-2b-lora
 Space Hugging Face yang menjalankan model kini butuh langganan PRO, jadi server Qwen dinyalakan di Colab saat
 diperlukan (demo, user testing): buka
 https://colab.research.google.com/github/rizkyandito/bisindo-isyarat-model/blob/main/Server_Qwen_Colab.ipynb →
-*T4 GPU* → *Run all*. Notebook mencetak link web `…vercel.app/#/chat?qwen=https://xxxx.gradio.live` (+ QR).
+*T4 GPU* → *Run all*. Notebook mencetak tombol **Buka halaman pengembang** (`…vercel.app/pengembang#qwen=…`):
+masuk dengan kata sandi, klik **Simpan & aktifkan**, dan semua pengguna web langsung memakai server ini.
 Browser pengguna memanggil server Qwen langsung (tidak lewat Vercel), jadi tidak terkena batas waktu Vercel.
 Selama notebook mati, web menampilkan "Server Qwen tidak aktif". Bila nanti berlangganan PRO, `space_qwen/`
-bisa diunggah apa adanya sebagai Space (ZeroGPU) dan link `?qwen=https://<user>-<space>.hf.space` dipakai permanen.
+bisa diunggah apa adanya sebagai Space (ZeroGPU) dan link `https://<user>-<space>.hf.space` disimpan sekali
+di halaman pengembang.
 
 ## Catatan repo
 
